@@ -1,0 +1,12 @@
+issue_type,record_id,severity,description,likely_root_cause,recommended_action
+Duplicate Invoice ID,INV-0026,High,Invoice identifier appears 2 times.,Duplicate invoice creation or failed synchronization retry.,Review source records and retain only the valid invoice.
+Duplicate Payment ID,PAY-0182,High,Payment identifier appears 2 times.,Duplicate payment sync or retry process.,Verify payment processor record and remove duplicate entry.
+Incorrect Invoice Total,INV-0081,High,Stored total $2565.60; expected $2530.60.,Calculation error or modified transaction value.,Recalculate invoice total and verify accounting sync.
+Missing Payment,INV-0044,High,Paid invoice has no matching payment record.,Payment sync failure or incomplete accounting integration.,Check payment provider and reprocess synchronization.
+Payment Amount Mismatch,INV-0026,High,Invoice and payment differ by $1309.94.,"Partial payment, incorrect amount, or synchronization error.",Verify payment processor amount against invoice total.
+Payment Amount Mismatch,INV-0081,High,Invoice and payment differ by $35.0.,"Partial payment, incorrect amount, or synchronization error.",Verify payment processor amount against invoice total.
+Payment Amount Mismatch,INV-0102,High,Invoice and payment differ by $20.0.,"Partial payment, incorrect amount, or synchronization error.",Verify payment processor amount against invoice total.
+Invalid Customer Reference,INV-0154,Medium,Customer CUST-999 does not exist in customer master.,Invalid identifier mapping or stale customer reference.,Validate customer mapping and update source record.
+Invalid Payment Date,INV-0026,Medium,Payment date 2026-05-25 occurs before invoice date 2026-07-04.,Incorrect timestamp mapping or source system date issue.,Verify timestamps in both systems and correct invalid date.
+Invalid Payment Date,INV-0126,Medium,Payment date 2026-07-21 occurs before invoice date 2026-07-24.,Incorrect timestamp mapping or source system date issue.,Verify timestamps in both systems and correct invalid date.
+Invalid Tax Code,INV-0063,Medium,Unsupported tax code: TX_UNKNOWN.,Tax mapping configuration error.,Review tax-code mapping and replace with valid configuration.

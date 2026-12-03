@@ -1,0 +1,9 @@
+issue_id,record,issue_type
+ISS-001,INV-0027,Duplicate Invoice ID
+ISS-002,INV-0044,Missing Payment
+ISS-003,INV-0063,Invalid Tax Code
+ISS-004,INV-0081,Incorrect Invoice Total
+ISS-005,INV-0102,Payment Amount Mismatch
+ISS-006,INV-0126,Payment Date Before Invoice Date
+ISS-007,INV-0154,Invalid Customer Reference
+ISS-008,PAY-0182,Duplicate Payment ID
